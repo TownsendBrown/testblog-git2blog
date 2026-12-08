@@ -1,5 +1,5 @@
 {
-  "body" : "Hello, this is a test post.",
+  "body" : "Hello, this is a test post.\n\nThis post was created using the Git2Blog IOS app.",
   "date" : "2026-11-10T20:48:52Z",
   "links" : [
     "https://example.com/"
